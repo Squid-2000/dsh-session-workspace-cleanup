@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 — 2026-12-03
+
+- Fix the package description encoding so the plugin card shows readable Chinese.
+
 ## 0.1.0 — 2026-12-03
 
 First public release.
