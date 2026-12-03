@@ -1,7 +1,7 @@
 {
   "name": "session-workspace-cleanup",
-  "version": "0.1.0",
-  "description": "按会话清理 Agent 改过的文件：先看 diff，再决定隔离还是永久删除。 Review files added or modified by a live DSH Session, preview the changes, then quarantine or delete them.",
+  "version": "0.1.1",
+  "description": "按会话清理 Agent 改过的文件：先看 diff，再决定隔离还是永久删除。 · Review files added or modified by a live DSH Session, preview the changes, then quarantine or delete them.",
   "type": "module",
   "main": "index.js",
   "exports": {
