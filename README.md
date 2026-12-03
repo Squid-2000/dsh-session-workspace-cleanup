@@ -52,7 +52,7 @@ DSH 0.2.1 及以上：打开 **插件 → 插件市场**，搜索
 在 DSH 的插件管理器中选择“从压缩包/URL 安装”，或执行：
 
 ```sh
-dsh plugin add https://github.com/Squid-2000/dsh-session-workspace-cleanup/releases/download/v0.1.0/session-workspace-cleanup-0.1.0.tgz
+dsh plugin add https://github.com/Squid-2000/dsh-session-workspace-cleanup/releases/download/v0.1.1/session-workspace-cleanup-0.1.1.tgz
 ```
 
 桌面端请在 **插件 → 添加插件** 里粘贴同一个 URL。安装后重启 DSH 窗口；侧边栏会
@@ -164,7 +164,7 @@ Use **Plugins → Plugin market** and search for `Session Workspace Cleanup`, or
 install the GitHub Release tarball:
 
 ```sh
-dsh plugin add https://github.com/Squid-2000/dsh-session-workspace-cleanup/releases/download/v0.1.0/session-workspace-cleanup-0.1.0.tgz
+dsh plugin add https://github.com/Squid-2000/dsh-session-workspace-cleanup/releases/download/v0.1.1/session-workspace-cleanup-0.1.1.tgz
 ```
 
 Restart the DSH window after installing. The sidebar icon appears as a small file
