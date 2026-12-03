@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session workspace cleanup",
+    "description": "Lists the files each live Session added or modified from dsh-workspace-changes records, previews the before/after diff, and moves selected files to a quarantine folder or deletes them after confirmation. Open it from the file-tray icon in the left sidebar. Change records exist only while the Host process runs and only for top-level Sessions with a working directory."
+  }
+}

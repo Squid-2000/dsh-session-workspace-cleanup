@@ -1,0 +1,63 @@
+{
+  "name": "session-workspace-cleanup",
+  "version": "0.1.0",
+  "description": "按会话清理 Agent 改过的文件：先看 diff，再决定隔离还是永久删除。 Review files added or modified by a live DSH Session, preview the changes, then quarantine or delete them.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "icon": "icon.svg",
+  "license": "MIT",
+  "author": "Squid-2000",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Squid-2000/dsh-session-workspace-cleanup.git"
+  },
+  "homepage": "https://github.com/Squid-2000/dsh-session-workspace-cleanup#readme",
+  "bugs": {
+    "url": "https://github.com/Squid-2000/dsh-session-workspace-cleanup/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "workspace",
+    "cleanup",
+    "quarantine",
+    "session"
+  ],
+  "engines": {
+    "node": ">=20.0.0",
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}

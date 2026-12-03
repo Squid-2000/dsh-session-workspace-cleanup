@@ -1,0 +1,3 @@
+- insert:
+    - id: session-workspace-cleanup
+      name: session-workspace-cleanup
